@@ -37,31 +37,43 @@ export const ABOUT = {
 export const SKILLS = [
   {
     category: "Languages",
-    items: ["C", "C++", "Java", "Python", "JavaScript", "PHP"],
+    items: ["C", "C++", "Java", "Python", "JavaScript", "PHP", "SQL"],
   },
   {
     category: "Frontend",
-    items: ["HTML5", "CSS3", "React.js"],
+    items: ["HTML5", "CSS3", "React.js", "Tailwind CSS"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Express.js", "PHP", "REST APIs"],
+    items: ["Node.js", "Express.js", "PHP", "REST APIs", "WebSockets"],
   },
   {
     category: "Databases",
-    items: ["MySQL", "MongoDB"],
+    items: ["MySQL", "PostgreSQL", "MongoDB"],
   },
   {
     category: "Security & Auth",
-    items: ["JWT", "OAuth 2.0", "bcrypt", "AES-256 Encryption", "RBAC"],
+    items: ["JWT", "OAuth 2.0", "bcrypt", "AES-256 Encryption", "RBAC", "Session Security"],
   },
   {
     category: "Tools",
-    items: ["Git", "GitHub", "Figma", "Vercel"],
+    items: ["Git", "GitHub", "Postman", "Linux", "Figma", "Vercel", "VS Code"],
   },
 ];
 
 export const PROJECTS = [
+  {
+    title: "Campus Wheels",
+    tagline: "Real-Time Transit & College Bus Tracking System",
+    stack: [
+      "React Native", "React", "Node.js", "Express.js",
+      "PostgreSQL", "Socket.io", "TypeScript", "Zod",
+    ],
+    description:
+      "Full-stack real-time transit system with a dual-role mobile app (Passenger/Driver) and Admin web dashboard, enabling live sub-second GPS tracking via WebSockets and route management. Includes JWT and HTTP-Only cookie session auth with CSRF defense and append-only cryptographic audit logging for incident records.",
+    live: "https://college-bus-tracking-system-pi.vercel.app",
+    source: "https://github.com/Akhil-V04/college-bus-tracking-system",
+  },
   {
     title: "EMAR",
     tagline: "Electronic Medical Access Record System",
