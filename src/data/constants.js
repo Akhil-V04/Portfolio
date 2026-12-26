@@ -157,6 +157,12 @@ export const LEADERSHIP = [
 
 export const CERTIFICATIONS = [
   {
+    title: "ServiceNow Virtual Internship",
+    issuer: "ServiceNow University · AICTE · SmartBridge",
+    file: "/assets/certifications/servicenw_virtual_internship.jpeg",
+    logo: "/assets/logos/servicenow.png",
+  },
+  {
     title: "Python Full Stack",
     issuer: "EduSkills",
     file: "/assets/certifications/Python Full Stack_ISO.pdf",
